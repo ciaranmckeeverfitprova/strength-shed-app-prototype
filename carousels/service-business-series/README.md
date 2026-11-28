@@ -62,3 +62,30 @@ cd source
 python3 gen.py
 node render.cjs out          # needs Playwright + Chromium
 ```
+
+---
+
+## 04 Christmas, Scheduled (the offer, 9 slides, DM "SORTED")
+**Hook:** a phone lock screen at 09:00 on Christmas Day, with Instagram and Facebook "your post has been published" notifications. Headline: "Post all Christmas. Without opening Instagram once."
+
+**Flow:** the December problem (feeds go quiet before January, the busiest month for booking) → calendar of the 2-week Christmas gap → the offer → what's included → 3 steps → the same calendar, now full → price → CTA.
+
+**Pricing:** £297 one-off covers now until the first week of January (about 6 weeks, normally worth £675 at £450/month). If they stay on in January, the £297 comes off their first month. 5 spots, book by Fri 11 Dec, so everything is built before Christmas week.
+
+**Caption**
+
+Christmas Day, 9am. Your post goes live. You're still in your pyjamas. 🎄
+
+Most service businesses go quiet over Christmas, right before January, when people finally book the gym, the coach, the clinic. Then they start the year cold.
+
+This year, my AI team will create your content from your own photos and videos (carousels, edited reels, captions) and schedule it all to Facebook and Instagram from now until the first week of January.
+
+You send your photos. That's it.
+
+🎁 £297 for the whole Christmas period (normally £675)
+✅ Stay on in January and your £297 comes off your first month
+⚠️ 5 spots only. Book by Friday 11 December, so everything's built before I take Christmas off too.
+
+👉 DM me "SORTED" and I'll send you everything you need to get started.
+
+Rebuild with `python3 gen_offer.py && node render.cjs out d`.

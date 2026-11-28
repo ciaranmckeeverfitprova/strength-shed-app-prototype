@@ -9,7 +9,7 @@ const { chromium } = require(require('child_process').execSync('npm root -g').to
   const filters = process.argv.slice(3);
   fs.mkdirSync(outDir, { recursive: true });
   const files = fs.readdirSync(__dirname)
-    .filter(f => /^[abc]\d\d\.html$/.test(f))
+    .filter(f => /^[a-z]\d\d\.html$/.test(f))
     .filter(f => !filters.length || filters.some(x => f.startsWith(x)))
     .sort();
   const b = await chromium.launch();
