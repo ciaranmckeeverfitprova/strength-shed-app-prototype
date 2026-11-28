@@ -1,0 +1,79 @@
+/* Sibling systems on the Founder Freedom AI kit (base.css):
+   A = The Christmas Rota, B = The Invoice, C = The Field Manual */
+:root{--mono:'JetBrains Mono',ui-monospace,monospace;--gold:#ffc14d;--paper:#f4f1ea;--ink-2:#141922}
+.mono{font-family:var(--mono)}
+.kick{font:700 22px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--blue-hi)}
+.kick:before{content:"";display:inline-block;width:46px;height:2px;background:currentColor;vertical-align:middle;margin-right:16px}
+.g-light .kick{color:var(--blue)}
+.src{font:500 17px/1.4 var(--mono);color:#7f8ea6;letter-spacing:.02em}
+
+/* plain black ground for B */
+.g-black{background:
+  radial-gradient(800px 600px at 100% 0%, rgba(10,132,255,.22), transparent 60%),
+  linear-gradient(180deg,#0b0e14 0%,#05070b 100%)}
+/* blueprint grid for C */
+.g-grid{background:
+  linear-gradient(rgba(70,166,255,.07) 1px,transparent 1px) 0 0/54px 54px,
+  linear-gradient(90deg,rgba(70,166,255,.07) 1px,transparent 1px) 0 0/54px 54px,
+  radial-gradient(900px 620px at 90% -5%, rgba(10,132,255,.35), transparent 62%),
+  linear-gradient(180deg,#0a1830 0%,#060b16 55%,#04060b 100%)}
+
+/* A: rota grid */
+.rota{position:absolute;left:var(--m);width:936px;border-radius:22px;overflow:hidden;z-index:6;
+  background:rgba(255,255,255,.04);border:1.5px solid rgba(255,255,255,.14);box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.rota .row{display:grid;grid-template-columns:330px repeat(3,1fr);align-items:center;border-top:1px solid rgba(255,255,255,.09)}
+.rota .row:first-child{border-top:none;background:rgba(10,132,255,.14)}
+.rota .row>div{padding:0 22px;height:74px;display:flex;align-items:center}
+.rota .hd{font:700 21px/1 var(--mono);letter-spacing:.12em;color:var(--blue-hi);justify-content:center}
+.rota .hd:first-child{justify-content:flex-start;color:#9fb0c8}
+.rota .task{font:600 27px/1.1 var(--sans);color:#e6ecf6}
+.rota .cell{justify-content:center}
+.chip{display:inline-flex;align-items:center;justify-content:center;min-width:118px;height:46px;padding:0 18px;border-radius:999px;
+  font:800 22px/1 var(--mono);letter-spacing:.12em}
+.chip.you{background:rgba(255,59,78,.16);color:#ff6b7a;border:1.5px solid rgba(255,59,78,.55)}
+.chip.ai{background:var(--blue);color:#fff;box-shadow:0 0 18px rgba(10,132,255,.6)}
+.chip.off{background:var(--gold);color:#1a1200;box-shadow:0 0 22px rgba(255,193,77,.6)}
+
+/* A: ID badges */
+.badge{position:absolute;width:450px;height:340px;border-radius:24px;padding:46px 32px 28px;z-index:6;
+  background:linear-gradient(160deg,#122746 0%,#0a1428 100%);border:1.5px solid rgba(70,166,255,.45);
+  box-shadow:0 24px 50px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08)}
+.badge:before{content:"";position:absolute;top:16px;left:50%;transform:translateX(-50%);width:84px;height:12px;border-radius:8px;background:#04060b;box-shadow:inset 0 1px 2px rgba(0,0,0,.8)}
+.badge .role{font:700 19px/1 var(--mono);letter-spacing:.16em;color:var(--blue-hi)}
+.badge .nm{font:400 58px/1 var(--display);text-transform:uppercase;margin:12px 0 12px}
+.badge p{font:400 24px/1.35 var(--sans);color:#c3cfe2}
+.badge .on{position:absolute;left:32px;bottom:24px;font:700 18px/1 var(--mono);letter-spacing:.14em;color:#7dffb0}
+.badge .on:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:#3dff8f;box-shadow:0 0 10px #3dff8f;margin-right:10px}
+
+/* B: receipt */
+.receipt{position:absolute;background:var(--paper);color:#151820;padding:46px 50px 40px;z-index:6;
+  font:500 27px/1.5 var(--mono);box-shadow:0 40px 80px rgba(0,0,0,.6)}
+.receipt:after{content:"";position:absolute;left:0;right:0;bottom:-16px;height:16px;
+  background:linear-gradient(135deg,var(--paper) 50%,transparent 50%) 0 0/32px 32px repeat-x,
+             linear-gradient(-135deg,var(--paper) 50%,transparent 50%) 0 0/32px 32px repeat-x}
+.receipt .ln{display:flex;justify-content:space-between;gap:16px}
+.receipt .dots{flex:1;border-bottom:2px dotted #9aa0aa;margin-bottom:12px}
+.receipt hr{border:none;border-top:2px dashed #b9bcc2;margin:20px 0}
+.stamp{position:absolute;z-index:8;padding:12px 26px;border:5px solid var(--red);color:var(--red);border-radius:12px;
+  font:400 54px/1 var(--display);letter-spacing:.06em;text-transform:uppercase}
+
+/* B: fear cards */
+.strike{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:6px}
+
+/* C: ghost numerals + cards */
+.ghost{position:absolute;font:400 470px/.8 var(--display);color:transparent;-webkit-text-stroke:3px rgba(70,166,255,.45);z-index:2;letter-spacing:-.02em}
+.card{position:absolute;left:var(--m);width:936px;border-radius:22px;padding:30px 36px;z-index:6}
+.card .lb{font:700 20px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+.card p{font:500 31px/1.38 var(--sans)}
+.card.bad{background:rgba(255,255,255,.05);border:1.5px solid rgba(255,255,255,.14)}
+.card.bad .lb{color:#ff6b7a}
+.card.bad p{color:#d6deea}
+.card.good{background:linear-gradient(135deg,#0a84ff 0%,#0657c9 100%);box-shadow:0 24px 50px rgba(10,132,255,.35)}
+.card.good .lb{color:#cfe6ff}
+.card.good p{color:#fff;font-weight:600}
+.eg{position:absolute;left:var(--m);width:936px;z-index:6;font:500 28px/1.4 var(--sans);color:#a9b8cf}
+.eg b{font:700 20px/1 var(--mono);letter-spacing:.14em;color:var(--gold);margin-right:12px}
+.redact{display:inline-block;height:30px;border-radius:6px;background:rgba(255,255,255,.16);vertical-align:middle}
+.niche{display:inline-block;padding:10px 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.28);
+  font:700 19px/1 var(--mono);letter-spacing:.14em;color:#e6ecf6;margin-right:10px}
+.bauble.nb:before,.bauble.nb:after{display:none}
