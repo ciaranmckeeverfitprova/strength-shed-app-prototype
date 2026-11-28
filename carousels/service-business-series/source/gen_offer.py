@@ -4,7 +4,7 @@ from gen import page, cta, cutout, TICK
 
 D = 9
 PRICE = "&pound;297"
-SPOTS = "5 SPOTS &middot; BOOK BY FRI 11 DEC"
+SPOTS = "CLOSES FRI 4 DEC, 12PM &middot; 5 SPACES"
 
 CAMERA = ('<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2">'
           '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="#fff"/></svg>')
@@ -29,6 +29,7 @@ def calendar(top, cell_class):
 
 
 XMAS_BREAK = (datetime.date(2026, 12, 21), datetime.date(2027, 1, 3))
+START = datetime.date(2026, 12, 7)
 in_break = lambda d: XMAS_BREAK[0] <= d <= XMAS_BREAK[1]
 
 # 01 - lock screen hook
@@ -64,9 +65,9 @@ page('d04', 4, D, 'g-dark', f'''
 <div class="abs kick" style="left:var(--m);top:200px">My Christmas offer</div>
 <div class="abs d" style="left:66px;top:250px;font-size:170px">Christmas,</div>
 <div class="abs s glow" style="left:70px;top:405px;font-size:170px;line-height:1;color:var(--blue)">scheduled.</div>
-<div class="abs" style="left:var(--m);top:640px;width:560px;font:500 36px/1.42 var(--sans);color:#dbe4f1;z-index:6">My AI team creates your content from <b style="color:#fff">your own photos and videos</b>, and schedules it to <b style="color:#fff">Facebook and Instagram</b> from now until the first week of January.</div>
+<div class="abs" style="left:var(--m);top:640px;width:560px;font:500 36px/1.42 var(--sans);color:#dbe4f1;z-index:6">My AI team creates your content from <b style="color:#fff">your own photos and videos</b>, and schedules it to <b style="color:#fff">Facebook and Instagram</b> for 5 weeks: Monday 7 December to Sunday 10 January.</div>
 <div class="abs" style="left:var(--m);top:1050px;display:flex;flex-direction:column;gap:14px;z-index:6">
-  <span class="chip ai" style="font-size:19px;justify-content:flex-start;width:max-content">NOW &rarr; FIRST WEEK OF JAN</span>
+  <span class="chip ai" style="font-size:19px;justify-content:flex-start;width:max-content">7 DEC &rarr; 10 JAN</span>
   <span class="chip off" style="font-size:19px;justify-content:flex-start;width:max-content">YOU DON&rsquo;T POST ONCE</span></div>
 {cutout(-170, 760, 980)}
 ''', flakes=24)
@@ -89,7 +90,7 @@ page('d05', 5, D, 'g-dark', f'''
 # 06 - how it works (light)
 STEPS = [("Send", "Drop your photos and video clips into one folder."),
          ("Approve", "My AI team builds your carousels, reels and captions. You give them the thumbs up."),
-         ("Switch off", "Everything is scheduled to Facebook &amp; Instagram through to the first week of January.")]
+         ("Switch off", "Everything is scheduled to Facebook &amp; Instagram for 5 weeks, 7 Dec to 10 Jan.")]
 steps = ''.join(
     f'<div style="display:flex;gap:34px;align-items:flex-start;padding:32px 0;border-top:2px solid rgba(10,27,56,.12)">'
     f'<div class="d" style="font-size:120px;line-height:.8;color:var(--blue);width:150px">0{k}</div>'
@@ -100,14 +101,14 @@ page('d06', 6, D, 'g-light', f'''
 <div class="abs kick" style="left:var(--m);top:200px">How it works</div>
 <div class="abs d" style="left:66px;top:250px;font-size:150px;color:var(--navy)">Three <span class="blue">steps.</span></div>
 <div class="abs" style="left:var(--m);top:450px;width:936px">{steps}</div>
-<div class="abs" style="left:var(--m);top:1150px;width:936px;font:700 20px/1.4 var(--mono);letter-spacing:.12em;color:#4a5a75">ALL BUILT &amp; SCHEDULED BEFORE CHRISTMAS WEEK</div>
+<div class="abs" style="left:var(--m);top:1150px;width:936px;font:700 20px/1.4 var(--mono);letter-spacing:.12em;color:#4a5a75">ORDERS CLOSE FRI 4 DEC, 12PM &middot; CONTENT STARTS MON 7 DEC</div>
 ''', chip=True, arrow_color="#0a1b38")
 
 # 07 - the same calendar, full
 page('d07', 7, D, 'g-dark', f'''
 <div class="abs kick" style="left:var(--m);top:200px">Your Christmas, scheduled</div>
 <div class="abs d" style="left:66px;top:250px;font-size:130px">No gap. <span class="s blue glow" style="text-transform:none;font-size:130px">No effort.</span></div>
-{calendar(480, lambda d: 'post off' if in_break(d) else 'post')}
+{calendar(480, lambda d: '' if d < START else ('post off' if in_break(d) else 'post'))}
 <div class="abs" style="left:var(--m);top:1080px;width:936px;font:600 36px/1.3 var(--sans);color:#e6ecf6">Posting every week. Starting January <span class="hi">warm, not cold.</span></div>
 ''', flakes=30)
 
@@ -117,9 +118,9 @@ page('d08', 8, D, 'g-dark', f'''
 <div class="abs" style="left:0;top:220px;width:1080px;height:360px;z-index:3;background:linear-gradient(180deg,transparent,#061022 92%)"></div>
 <div class="abs s" style="left:var(--m);top:440px;width:936px;font-size:66px;line-height:1.05;z-index:6">I&rsquo;m taking Christmas off. <span class="hi">So should you.</span></div>
 <div class="abs kick" style="left:var(--m);top:620px;z-index:6">The Christmas price</div>
-<div class="abs" style="left:var(--m);top:668px;z-index:6;font:500 30px/1.3 var(--sans);color:#9fb0c8">6 weeks of content. Normally <span style="text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:4px">&pound;675</span></div>
+<div class="abs" style="left:var(--m);top:668px;z-index:6;font:500 30px/1.3 var(--sans);color:#9fb0c8">5 weeks of content. Normally <span style="text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:4px">&pound;519</span></div>
 <div class="abs d glow" style="left:60px;top:720px;font-size:250px;color:var(--blue);z-index:6">{PRICE}</div>
-<div class="abs" style="left:700px;top:760px;width:310px;z-index:6;font:600 30px/1.3 var(--sans)">One-off. Everything from now until the first week of January.</div>
+<div class="abs" style="left:700px;top:760px;width:310px;z-index:6;font:600 30px/1.3 var(--sans)">One-off. 5 weeks of content, 7&nbsp;Dec&nbsp;&ndash; 10&nbsp;Jan.</div>
 <div class="abs" style="left:var(--m);top:1000px;width:936px;z-index:6;background:var(--gold);color:#1a1200;border-radius:18px;padding:24px 30px;font:800 34px/1.25 var(--sans)">
   Stay on in January? Your {PRICE} comes off your first month.</div>
 <div class="abs" style="left:var(--m);top:1160px;z-index:6;font:700 20px/1 var(--mono);letter-spacing:.14em;color:#ffcf7a">{SPOTS}</div>

@@ -70,7 +70,7 @@ node render.cjs out          # needs Playwright + Chromium
 
 **Flow:** the December problem (feeds go quiet before January, the busiest month for booking) → calendar of the 2-week Christmas gap → the offer → what's included → 3 steps → the same calendar, now full → price → CTA.
 
-**Pricing:** £297 one-off covers now until the first week of January (about 6 weeks, normally worth £675 at £450/month). If they stay on in January, the £297 comes off their first month. 5 spots, book by Fri 11 Dec, so everything is built before Christmas week.
+**Pricing:** £297 one-off for 5 weeks of content, Mon 7 Dec to Sun 10 Jan (normally about £519 at £450/month). If they stay on in January, the £297 comes off their first month. Orders close at 12pm on Fri 4 Dec. 5 spaces.
 
 **Caption**
 
@@ -78,13 +78,13 @@ Christmas Day, 9am. Your post goes live. You're still in your pyjamas. 🎄
 
 Most service businesses go quiet over Christmas, right before January, when people finally book the gym, the coach, the clinic. Then they start the year cold.
 
-This year, my AI team will create your content from your own photos and videos (carousels, edited reels, captions) and schedule it all to Facebook and Instagram from now until the first week of January.
+This year, my AI team will create your content from your own photos and videos (carousels, edited reels, captions) and schedule it all to Facebook and Instagram for 5 weeks, from Monday 7 December to Sunday 10 January.
 
 You send your photos. That's it.
 
-🎁 £297 for the whole Christmas period (normally £675)
+🎁 £297 for all 5 weeks (normally £519)
 ✅ Stay on in January and your £297 comes off your first month
-⚠️ 5 spots only. Book by Friday 11 December, so everything's built before I take Christmas off too.
+⏰ Closes 12pm this Friday (4 December), so everything's built and running before I take Christmas off too. 5 spaces.
 
 👉 DM me "SORTED" and I'll send you everything you need to get started.
 
