@@ -1,0 +1,12 @@
+{
+  "total_spaces": 4,
+  "confirmed_paid_bookings": 0,
+  "remaining_spaces": 4,
+  "availability_verified": false,
+  "offer_open": true,
+  "deadline": "2026-12-04T18:00:00 Europe/London",
+  "saturday_contingency_authorised": false,
+  "last_updated": "2026-11-29",
+  "updated_by": "Claude (initial set-up, no bookings confirmed yet)",
+  "notes": "Only the owner confirms bookings. Claude never changes these numbers without the owner's explicit confirmation."
+}
