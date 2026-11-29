@@ -18,4 +18,5 @@ The scheduled task "Founder Freedom AI — Christmas Campaign Daily Delivery" fi
    - The caption from `caption.md`, in a fenced block so it's easy to copy on a phone
    - Deadline and availability reminders, including the status summary (bookings, remaining, verified yes/no)
    - The action required before publishing (from `publishing_instructions.md`)
-6. **Never** change the status numbers without the owner's explicit confirmation. Never state a remaining-space number that isn't verified. Never add pricing or booking links.
+6. If a PushNotification tool is available, also send one short push ("Today's Christmas Content Takeover assets are ready") so it reaches the owner's phone.
+7. **Never** change the status numbers without the owner's explicit confirmation. Never state a remaining-space number that isn't verified. Never add pricing or booking links.
